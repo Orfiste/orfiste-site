@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>try{var s=localStorage.getItem("color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch(e){}</script>
+  <title>Enoque Caide | Orfiste — Systems, Cloud &amp; Backend Engineering</title>
+  <meta name="description" content="Systems, Linux cloud infrastructure, operational security, and backend software engineering portfolio by Enoque Caide (Orfiste). Remote worldwide from Brazil (UTC-3).">
+  <link rel="canonical" href="https://orfiste.com/">
+  <meta property="og:title" content="Enoque Caide | Orfiste">
+  <meta property="og:description" content="Hardened Linux infrastructure, cloud operations, operational security, and modular backend engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://orfiste.com/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Enoque Caide — Orfiste home">
+        <span class="brand-mark" aria-hidden="true">OC</span>
+        <span class="brand-text">Enoque Caide <span class="brand-sep">/</span> Orfiste</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#tracks" data-i18n="navTracks">Focus</a></li>
+          <li><a href="#stack" data-i18n="navStack">Stack</a></li>
+          <li><a href="#case-studies" data-i18n="navCases">Case Studies</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="ctrl-btn lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="ctrl-btn lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <button type="button" id="theme-toggle" class="ctrl-btn theme-btn" aria-label="Toggle color scheme">
+          <span class="theme-opt theme-to-dark" aria-hidden="true">Dark</span>
+          <span class="theme-opt theme-to-light" aria-hidden="true">Light</span>
+          <span class="sr-only" data-i18n="themeSrLabel">Toggle light or dark color scheme</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="heroLocation">Brazil &middot; Remote Worldwide &middot; UTC-3</p>
+        <h1>Enoque Caide <span class="hero-brand">| Orfiste</span></h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Systems, Cloud Infrastructure &amp; Backend Software Engineer
+        </p>
+        <p class="hero-summary" data-i18n="heroSummary">
+          I build, harden, and operate lean production platforms &mdash; from encrypted Linux workstations and Cloudflare-backed VPS deployments to modular multi-tenant backends with microsecond SQL profiling and verified disaster recovery.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#case-studies" data-i18n="ctaCases">Read Case Studies</a>
+          <a class="btn btn-secondary" href="#contact" data-i18n="ctaContact">Get in Touch</a>
+        </div>
+        <dl class="hero-proof" aria-label="Selected engineering highlights">
+          <div class="proof-item">
+            <dt data-i18n="proof1Label">Automated Tests</dt>
+            <dd>148 / 148 + E2E</dd>
+          </div>
+          <div class="proof-item">
+            <dt data-i18n="proof2Label">API Refactor Latency</dt>
+            <dd>12 &ndash; 28 ms</dd>
+          </div>
+          <div class="proof-item">
+            <dt data-i18n="proof3Label">Verified DR Restore</dt>
+            <dd>34 tables (~3.8 s)</dd>
+          </div>
+          <div class="proof-item">
+            <dt data-i18n="proof4Label">Email Auth Policy</dt>
+            <dd>DMARC p=reject</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="tracks" class="section">
+      <div class="container">
+        <h2 data-i18n="tracksTitle">Core Focus Areas</h2>
+        <p class="section-lead" data-i18n="tracksLead">
+          Three complementary engineering tracks focused on measurable reliability, security, and maintainability.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <h3 data-i18n="track1Title">DevOps &amp; Linux Infrastructure</h3>
+            <p data-i18n="track1Body">
+              Lean Linux VPS administration, Nginx reverse-proxy tuning, Cloudflare DNS/Origin CA Full (strict), private R2 object storage, PM2 multi-environment isolation, and reproducible backup/restore pipelines.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="track2Title">Operational Security &amp; Hardening</h3>
+            <p data-i18n="track2Body">
+              Least-privilege access, default-deny host firewalls (ufw), full-disk LUKS2 encryption, Btrfs/Snapper rollback, role-split Ed25519 SSH keys, Tailscale private mesh, KVM/QEMU disposable labs, and SPF/DKIM/DMARC enforcement.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="track3Title">Backend &amp; Full-Stack Systems</h3>
+            <p data-i18n="track3Body">
+              Domain-driven modular monoliths in TypeScript/Next.js and Python/Flask, strict multi-tenant PostgreSQL 16 modeling, microsecond SQL optimization, RFC 7233 HTTP 206 streaming, WebSockets, and Playwright E2E gates.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="stackTitle">Technical Stack</h2>
+        <div class="grid-2 stack-grid">
+          <article class="stack-group">
+            <h3 data-i18n="stack1Title">Linux &amp; Virtualization</h3>
+            <p>Arch Linux, Ubuntu/Debian, Hyprland (Wayland), systemd, LUKS2, Btrfs, Snapper, grub-btrfs, KVM/QEMU, libvirt, edk2-ovmf (UEFI), Docker.</p>
+          </article>
+          <article class="stack-group">
+            <h3 data-i18n="stack2Title">Cloud, Edge &amp; Security</h3>
+            <p>Nginx (HTTP 444 drop, HTTP 206 unbuffered, WebSockets), Cloudflare (DNS, Origin CA, Full strict TLS, R2 private storage), Tailscale (WireGuard), ufw, OpenSSH Ed25519, KeePassXC, SPF/DKIM/DMARC.</p>
+          </article>
+          <article class="stack-group">
+            <h3 data-i18n="stack3Title">Backend &amp; Data</h3>
+            <p>TypeScript (strict), Node.js, Next.js (App Router), React, Python 3, Flask 3.1, Waitress WSGI, PostgreSQL 16, Prisma ORM, SQLAlchemy, SQLite, Zod, FFmpeg.</p>
+          </article>
+          <article class="stack-group">
+            <h3 data-i18n="stack4Title">Quality &amp; Engineering Governance</h3>
+            <p>Vitest / unit &amp; integration suites, Playwright E2E, custom ESLint AST rules, Git (.git/info/exclude), Conventional Commits, declarative manifests, automated sanitization gates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-studies" class="section">
+      <div class="container">
+        <h2 data-i18n="casesTitle">Technical Case Studies</h2>
+        <p class="section-lead" data-i18n="casesLead">
+          Sanitized, production-grounded engineering write-ups covering problem framing, architecture diagrams, trade-offs, verified metrics, and lessons learned.
+        </p>
+        <div id="cases-container" class="cases-list"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="contactTitle">Contact &amp; Profiles</h2>
+        <p class="section-lead" data-i18n="contactLead">
+          Open to remote DevOps, Linux infrastructure, operational security, and backend/full-stack opportunities worldwide (English &amp; Portuguese).
+        </p>
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:contact@orfiste.com">
+            <span class="contact-label" data-i18n="contactEmailLabel">Email</span>
+            <span class="contact-value">contact@orfiste.com</span>
+          </a>
+          <a class="contact-card" href="https://github.com/enoquecaide" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub (Personal)</span>
+            <span class="contact-value">github.com/enoquecaide</span>
+          </a>
+          <a class="contact-card" href="https://github.com/orfiste" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label" data-i18n="contactOrgLabel">GitHub (Organization)</span>
+            <span class="contact-value">github.com/orfiste</span>
+          </a>
+          <div class="contact-card contact-card-pending" data-linkedin-slot="">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value" data-i18n="contactLinkedinPending">Profile link coming soon</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Enoque Caide &middot; Orfiste</p>
+      <p data-i18n="footerMeta">Zero-dependency static site &middot; Remote worldwide (UTC-3)</p>
+    </div>
+  </footer>
+
+  <script src="data/case-studies.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
